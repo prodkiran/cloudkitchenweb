@@ -1,0 +1,1531 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- primary meta tags -->
+  <title>Cloud Kitchen - Amazing & Delicious Food</title>
+  <meta name="title" content="Cloud Kitchen - Amazing & Delicious Food">
+
+  <!-- favicon -->
+  <link rel="shortcut icon" href="./favicon.svg" type="image/svg+xml">
+
+  <!-- google font link -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&family=Forum&display=swap" rel="stylesheet">
+
+  <!-- custom css link (main site + auth system merged) -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <!-- preload images -->
+  <link rel="preload" as="image" href="./assets/images/hero-slider-1.jpg">
+  <link rel="preload" as="image" href="./assets/images/hero-slider-2.jpg">
+  <link rel="preload" as="image" href="./assets/images/hero-slider-3.jpg">
+
+</head>
+
+<body id="top">
+
+  <!-- PRELOADER -->
+  <div class="preload" data-preaload>
+    <div class="circle"></div>
+    <p class="text">Cloud Kitchen</p>
+  </div>
+
+
+  <!-- #HEADER -->
+  <header class="header" data-header>
+    <div class="container">
+
+      <a href="#" class="logo">
+        <img src="./assets/images/logo.svg" width="160" height="50" alt="Cloud Kitchen - Home">
+      </a>
+
+      <nav class="navbar" data-navbar>
+
+        <button class="close-btn" aria-label="close menu" data-nav-toggler>
+          <ion-icon name="close-outline" aria-hidden="true"></ion-icon>
+        </button>
+
+        <a href="#" class="logo">
+          <img src="./assets/images/logo.svg" width="160" height="50" alt="Cloud Kitchen - Home">
+        </a>
+
+        <ul class="navbar-list">
+
+          <li class="navbar-item">
+            <a href="#home" class="navbar-link hover-underline active">
+              <div class="separator"></div>
+              <span class="span">Home</span>
+            </a>
+          </li>
+
+          <li class="navbar-item">
+            <a href="#menu" class="navbar-link hover-underline">
+              <div class="separator"></div>
+              <span class="span">Menus</span>
+            </a>
+          </li>
+
+          <li class="navbar-item">
+            <a href="#about" class="navbar-link hover-underline">
+              <div class="separator"></div>
+              <span class="span">About Us</span>
+            </a>
+          </li>
+
+          <li class="navbar-item">
+            <a href="#" class="navbar-link hover-underline">
+              <div class="separator"></div>
+              <span class="span">Our Chefs</span>
+            </a>
+          </li>
+
+          <li class="navbar-item">
+            <a href="#" class="navbar-link hover-underline">
+              <div class="separator"></div>
+              <span class="span">Contact</span>
+            </a>
+          </li>
+
+        </ul>
+
+        <div class="text-center">
+          <p class="headline-1 navbar-title">Our Kitchen</p>
+
+          <address class="body-4">
+            Cloud Kitchen, Santhekatte, <br>
+            Udupi, 576105.
+          </address>
+
+          <p class="body-4 navbar-text">Operating: 9.30 am - 9.30pm</p>
+
+          <a href="mailto:orders@cloudkitchen.com" class="body-4 sidebar-link">orders@cloudkitchen.com</a>
+
+          <div class="separator"></div>
+
+          <p class="contact-label">Order Request</p>
+
+          <a href="tel:+88123123456" class="body-1 contact-number hover-underline">
+            +88-123-123456
+          </a>
+        </div>
+
+      </nav>
+
+      <!-- AUTH DROPDOWN START -->
+      <!--
+        Integration Note:
+        The original <a href="#" class="btn btn-secondary">Place Your Order</a>
+        is replaced with a dropdown wrapper. Visual styling of .btn.btn-secondary
+        is preserved via the existing CSS class; dropdown logic is appended in auth.js.
+      -->
+      <div class="auth-nav-wrapper" id="navbar-login-btn-wrapper">
+        <button class="btn btn-secondary login-btn" id="navbar-login-btn" aria-haspopup="true" aria-expanded="false"
+          aria-controls="auth-dropdown">
+          <span class="text text-1">LOGIN</span>
+          <span class="text text-2" aria-hidden="true">LOGIN</span>
+        </button>
+
+        <div class="auth-dropdown" id="auth-dropdown" role="menu" aria-label="Login options">
+          <button class="auth-dropdown-item" id="customer-login-option" role="menuitem">
+            <span class="item-icon"></span> Customer Login
+          </button>
+          <button class="auth-dropdown-item" id="dealer-login-option" role="menuitem">
+            <span class="item-icon"></span> Dealer Login
+          </button>
+        </div>
+      </div>
+      <!-- AUTH DROPDOWN END -->
+
+      <button class="nav-open-btn" aria-label="open menu" data-nav-toggler>
+        <span class="line line-1"></span>
+        <span class="line line-2"></span>
+        <span class="line line-3"></span>
+      </button>
+
+      <div class="overlay" data-nav-toggler data-overlay></div>
+
+    </div>
+  </header>
+
+
+  <main>
+    <article>
+
+      <!-- #HERO -->
+      <section class="hero text-center" aria-label="home" id="home">
+
+        <ul class="hero-slider" data-hero-slider>
+
+          <li class="slider-item active" data-hero-slider-item>
+
+            <div class="slider-bg">
+              <img src="./assets/images/hero-slider-1.jpg" width="1880" height="950" alt="" class="img-cover">
+            </div>
+
+            <p class="label-2 section-subtitle slider-reveal">Tradational & Hygine</p>
+
+            <h1 class="display-1 hero-title slider-reveal">
+              For the love of <br>
+              delicious food
+            </h1>
+
+            <p class="body-2 hero-text slider-reveal">
+              Order with friends & feel the joy of mouthwatering food
+            </p>
+
+            <a href="#" class="btn btn-primary slider-reveal">
+              <span class="text text-1">View Our Menu</span>
+              <span class="text text-2" aria-hidden="true">View Our Menu</span>
+            </a>
+
+          </li>
+
+          <li class="slider-item" data-hero-slider-item>
+
+            <div class="slider-bg">
+              <img src="./assets/images/hero-slider-2.jpg" width="1880" height="950" alt="" class="img-cover">
+            </div>
+
+            <p class="label-2 section-subtitle slider-reveal">delightful experience</p>
+
+            <h1 class="display-1 hero-title slider-reveal">
+              Flavors Inspired by <br>
+              the Seasons
+            </h1>
+
+            <p class="body-2 hero-text slider-reveal">
+              Come with family & feel the joy of mouthwatering food
+            </p>
+
+            <a href="#" class="btn btn-primary slider-reveal">
+              <span class="text text-1">View Our Menu</span>
+              <span class="text text-2" aria-hidden="true">View Our Menu</span>
+            </a>
+
+          </li>
+
+          <li class="slider-item" data-hero-slider-item>
+
+            <div class="slider-bg">
+              <img src="./assets/images/hero-slider-3.jpg" width="1880" height="950" alt="" class="img-cover">
+            </div>
+
+            <p class="label-2 section-subtitle slider-reveal">amazing & delicious</p>
+
+            <h1 class="display-1 hero-title slider-reveal">
+              Where every flavor <br>
+              tells a story
+            </h1>
+
+            <p class="body-2 hero-text slider-reveal">
+              Order with family & feel the joy of mouthwatering food
+            </p>
+
+            <a href="#" class="btn btn-primary slider-reveal">
+              <span class="text text-1">View Our Menu</span>
+              <span class="text text-2" aria-hidden="true">View Our Menu</span>
+            </a>
+
+          </li>
+
+        </ul>
+
+        <button class="slider-btn prev" aria-label="slide to previous" data-prev-btn>
+          <ion-icon name="chevron-back"></ion-icon>
+        </button>
+
+        <button class="slider-btn next" aria-label="slide to next" data-next-btn>
+          <ion-icon name="chevron-forward"></ion-icon>
+        </button>
+
+        <a href="#" class="hero-btn has-after">
+          <img src="./assets/images/hero-icon.png" width="48" height="48" alt="order icon">
+          <span class="label-2 text-center span">Order Now</span>
+        </a>
+
+      </section>
+
+
+      <!-- #SERVICE -->
+      <section class="section service bg-black-10 text-center" aria-label="service">
+        <div class="container">
+
+          <p class="section-subtitle label-2">Flavors For Royalty</p>
+
+          <h2 class="headline-1 section-title">We Offer Top Notch</h2>
+
+          <p class="section-text">
+            Lorem Ipsum is simply dummy text of the printing and typesetting industry lorem Ipsum has been the industrys
+            standard dummy text ever.
+          </p>
+
+          <ul class="grid-list">
+
+            <li>
+              <div class="service-card">
+                <a href="#" class="has-before hover:shine">
+                  <figure class="card-banner img-holder" style="--width: 285; --height: 336;">
+                    <img src="./assets/images/service-1.jpg" width="285" height="336" loading="lazy" alt="Breakfast"
+                      class="img-cover">
+                  </figure>
+                </a>
+                <div class="card-content">
+                  <h3 class="title-4 card-title"><a href="#">Breakfast</a></h3>
+                  <a href="#" class="btn-text hover-underline label-2">View Menu</a>
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="service-card">
+                <a href="#" class="has-before hover:shine">
+                  <figure class="card-banner img-holder" style="--width: 285; --height: 336;">
+                    <img src="./assets/images/service-2.jpg" width="285" height="336" loading="lazy" alt="Appetizers"
+                      class="img-cover">
+                  </figure>
+                </a>
+                <div class="card-content">
+                  <h3 class="title-4 card-title"><a href="#">Appetizers</a></h3>
+                  <a href="#" class="btn-text hover-underline label-2">View Menu</a>
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="service-card">
+                <a href="#" class="has-before hover:shine">
+                  <figure class="card-banner img-holder" style="--width: 285; --height: 336;">
+                    <img src="./assets/images/service-3.jpg" width="285" height="336" loading="lazy" alt="Drinks"
+                      class="img-cover">
+                  </figure>
+                </a>
+                <div class="card-content">
+                  <h3 class="title-4 card-title"><a href="#">Drinks</a></h3>
+                  <a href="#" class="btn-text hover-underline label-2">View Menu</a>
+                </div>
+              </div>
+            </li>
+
+          </ul>
+
+          <img src="./assets/images/shape-1.png" width="246" height="412" loading="lazy" alt="shape"
+            class="shape shape-1 move-anim">
+          <img src="./assets/images/shape-2.png" width="343" height="345" loading="lazy" alt="shape"
+            class="shape shape-2 move-anim">
+
+        </div>
+      </section>
+
+
+      <!-- #ABOUT -->
+      <section class="section about text-center" aria-labelledby="about-label" id="about">
+        <div class="container">
+
+          <div class="about-content">
+
+            <p class="label-2 section-subtitle" id="about-label">Our Story</p>
+
+            <h2 class="headline-1 section-title">Every Fla vor Tells a Story</h2>
+
+            <p class="section-text">
+              Lorem Ipsum is simply dummy text of the printingand typesetting industry lorem Ipsum has been the
+              industrys standard dummy text ever since the when an unknown printer took a galley of type and scrambled
+              it to make a type specimen book It has survived not only five centuries, but also the leap into.
+            </p>
+
+            <div class="contact-label">Book Through Call</div>
+
+            <a href="tel:+804001234567" class="body-1 contact-number hover-underline">+80 (400) 123 4567</a>
+
+            <a href="#" class="btn btn-primary">
+              <span class="text text-1">Read More</span>
+              <span class="text text-2" aria-hidden="true">Read More</span>
+            </a>
+
+          </div>
+
+          <figure class="about-banner">
+
+            <img src="./assets/images/about-banner.jpg" width="570" height="570" loading="lazy" alt="about banner"
+              class="w-100" data-parallax-item data-parallax-speed="1">
+
+            <div class="abs-img abs-img-1 has-before" data-parallax-item data-parallax-speed="1.75">
+              <img src="./assets/images/about-abs-image.jpg" width="285" height="285" loading="lazy" alt=""
+                class="w-100">
+            </div>
+
+            <div class="abs-img abs-img-2 has-before">
+              <img src="./assets/images/badge-2.png" width="133" height="134" loading="lazy" alt="">
+            </div>
+
+          </figure>
+
+          <img src="./assets/images/shape-3.png" width="197" height="194" loading="lazy" alt="" class="shape">
+
+        </div>
+      </section>
+
+
+      <!-- #SPECIAL DISH -->
+      <section class="special-dish text-center" aria-labelledby="dish-label">
+
+        <div class="special-dish-banner">
+          <img src="./assets/images/special-dish-banner.jpg" width="940" height="900" loading="lazy" alt="special dish"
+            class="img-cover">
+        </div>
+
+        <div class="special-dish-content bg-black-10">
+          <div class="container">
+
+            <img src="./assets/images/badge-1.png" width="28" height="41" loading="lazy" alt="badge" class="abs-img">
+
+            <p class="section-subtitle label-2">Special Dish</p>
+
+            <h2 class="headline-1 section-title">Lobster Tortellini</h2>
+
+            <p class="section-text">
+              Lorem Ipsum is simply dummy text of the printingand typesetting industry lorem Ipsum has been the
+              industrys standard dummy text ever since the when an unknown printer took a galley of type.
+            </p>
+
+            <div class="wrapper">
+              <del class="del body-3">₹340.00</del>
+              <span class="span body-1">₹170.00</span>
+            </div>
+
+            <a href="#" class="btn btn-primary">
+              <span class="text text-1">View All Menu</span>
+              <span class="text text-2" aria-hidden="true">View All Menu</span>
+            </a>
+
+          </div>
+        </div>
+
+        <img src="./assets/images/shape-4.png" width="179" height="359" loading="lazy" alt="" class="shape shape-1">
+        <img src="./assets/images/shape-9.png" width="351" height="462" loading="lazy" alt="" class="shape shape-2">
+
+      </section>
+
+
+      <!-- #MENU -->
+      <section class="section menu" aria-label="menu-label" id="menu">
+        <div class="container">
+
+          <p class="section-subtitle text-center label-2">Special Selection</p>
+
+          <h2 class="headline-1 section-title text-center">Delicious Menu</h2>
+
+          <ul class="grid-list">
+
+            <li>
+              <div class="menu-card hover:card">
+                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                  <img src="./assets/images/menu-1.png" width="100" height="100" loading="lazy" alt="Greek Salad"
+                    class="img-cover">
+                </figure>
+                <div>
+                  <div class="title-wrapper">
+                    <h3 class="title-3"><a href="#" class="card-title">Salad</a></h3>
+                    <span class="badge label-1">Seasonal</span>
+                    <span class="span title-2">₹260.00</span>
+                  </div>
+                  <p class="card-text label-1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Veritatis a,
+                    unde autem obcaecati error voluptatibus modi molestias dolorem?</p>
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="menu-card hover:card">
+                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                  <img src="./assets/images/menu-2.png" width="100" height="100" loading="lazy" alt="Lasagne"
+                    class="img-cover">
+                </figure>
+                <div>
+                  <div class="title-wrapper">
+                    <h3 class="title-3"><a href="#" class="card-title">Lasagne</a></h3>
+                    <span class="span title-2">₹330.00</span>
+                  </div>
+                  <p class="card-text label-1">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Vel voluptates
+                    quod repellendus eveniet quae doloribus accusamus sed iste.</p>
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="menu-card hover:card">
+                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                  <img src="./assets/images/menu-3.png" width="100" height="100" loading="lazy" alt="Butternut Pumpkin"
+                    class="img-cover">
+                </figure>
+                <div>
+                  <div class="title-wrapper">
+                    <h3 class="title-3"><a href="#" class="card-title">Butternut Pumpkin</a></h3>
+                    <span class="span title-2">₹380.00</span>
+                  </div>
+                  <p class="card-text label-1">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Eum saepe
+                    quidem deserunt atque! Voluptatum dolores alias itaque.</p>
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="menu-card hover:card">
+                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                  <img src="./assets/images/menu-4.png" width="100" height="100" loading="lazy" alt="Prawn"
+                    class="img-cover">
+                </figure>
+                <div>
+                  <div class="title-wrapper">
+                    <h3 class="title-3"><a href="#" class="card-title">Prawn</a></h3>
+                    <span class="badge label-1">New</span>
+                    <span class="span title-2">₹330.00</span>
+                  </div>
+                  <p class="card-text label-1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellendus
+                    ullam sint, iste rerum tenetur voluptatum molestias accusantium.</p>
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="menu-card hover:card">
+                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                  <img src="./assets/images/menu-5.png" width="100" height="100" loading="lazy" alt="Crab"
+                    class="img-cover">
+                </figure>
+                <div>
+                  <div class="title-wrapper">
+                    <h3 class="title-3"><a href="#" class="card-title">Crab</a></h3>
+                    <span class="span title-2">₹180.00</span>
+                  </div>
+                  <p class="card-text label-1">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quam asperiores
+                    facere, optio totam sed fuga aspernatur ratione perspiciatis.</p>
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="menu-card hover:card">
+                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                  <img src="./assets/images/menu-6.png" width="100" height="100" loading="lazy" alt="Fish"
+                    class="img-cover">
+                </figure>
+                <div>
+                  <div class="title-wrapper">
+                    <h3 class="title-3"><a href="#" class="card-title">Fish</a></h3>
+                    <span class="span title-2">₹460.00</span>
+                  </div>
+                  <p class="card-text label-1">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quis nemo
+                    nobis, minima aliquid explicabo, deserunt corrupti laudantium.</p>
+                </div>
+              </div>
+            </li>
+
+          </ul>
+
+          <p class="menu-text text-center">
+            During winter daily from <span class="span">7:00 pm</span> to <span class="span">9:00 pm</span>
+          </p>
+
+          <a href="#" class="btn btn-primary">
+            <span class="text text-1">View All Menu</span>
+            <span class="text text-2" aria-hidden="true">View All Menu</span>
+          </a>
+
+          <img src="./assets/images/shape-5.png" width="921" height="1036" loading="lazy" alt="shape"
+            class="shape shape-2 move-anim">
+          <img src="./assets/images/shape-6.png" width="343" height="345" loading="lazy" alt="shape"
+            class="shape shape-3 move-anim">
+
+        </div>
+      </section>
+
+
+      <!-- #RESERVATION -->
+      <section class="reservation">
+        <div class="container">
+
+          <div class="form reservation-form bg-black-10">
+
+            <form action="" class="form-left">
+
+              <h2 class="headline-1 text-center">Place Your Order</h2>
+
+              <p class="form-text text-center">
+                Order request <a href="tel:+88123123456" class="link">+88-123-123456</a>
+                or fill out the order form
+              </p>
+
+              <div class="input-wrapper">
+                <input type="text" name="name" placeholder="Your Name" autocomplete="off" class="input-field">
+                <input type="tel" name="phone" placeholder="Phone Number" autocomplete="off" class="input-field">
+              </div>
+
+              <div class="input-wrapper">
+
+                <div class="icon-wrapper">
+                  <ion-icon name="person-outline" aria-hidden="true"></ion-icon>
+                  <select name="portion" class="input-field">
+                    <option value="1-portion">1 Portion</option>
+                    <option value="2-portion">2 Portions</option>
+                    <option value="3-portion">3 Portions</option>
+                    <option value="4-portion">4 Portions</option>
+                    <option value="5-portion">5 Portions</option>
+                    <option value="6-portion">6 Portions</option>
+                    <option value="7-portion">7 Portions</option>
+                  </select>
+                  <ion-icon name="chevron-down" aria-hidden="true"></ion-icon>
+                </div>
+
+                <div class="icon-wrapper">
+                  <ion-icon name="calendar-clear-outline" aria-hidden="true"></ion-icon>
+                  <input type="date" name="reservation-date" class="input-field">
+                  <ion-icon name="chevron-down" aria-hidden="true"></ion-icon>
+                </div>
+
+                <div class="icon-wrapper">
+                  <ion-icon name="time-outline" aria-hidden="true"></ion-icon>
+                  <select name="person" class="input-field">
+                    <option value="08:00am">08 : 00 am</option>
+                    <option value="09:00am">09 : 00 am</option>
+                    <option value="10:00am">10 : 00 am</option>
+                    <option value="11:00am">11 : 00 am</option>
+                    <option value="12:00am">12 : 00 am</option>
+                    <option value="01:00pm">01 : 00 pm</option>
+                    <option value="02:00pm">02 : 00 pm</option>
+                    <option value="03:00pm">03 : 00 pm</option>
+                    <option value="04:00pm">04 : 00 pm</option>
+                    <option value="05:00pm">05 : 00 pm</option>
+                    <option value="06:00pm">06 : 00 pm</option>
+                    <option value="07:00pm">07 : 00 pm</option>
+                    <option value="08:00pm">08 : 00 pm</option>
+                    <option value="09:00pm">09 : 00 pm</option>
+                    <option value="10:00pm">10 : 00 pm</option>
+                  </select>
+                  <ion-icon name="chevron-down" aria-hidden="true"></ion-icon>
+                </div>
+
+              </div>
+
+              <textarea name="message" placeholder="Message" autocomplete="off" class="input-field"></textarea>
+
+              <button type="submit" class="btn btn-secondary">
+                <span class="text text-1">Place Order</span>
+                <span class="text text-2" aria-hidden="true">Place Order</span>
+              </button>
+
+            </form>
+
+            <div class="form-right text-center" style="background-image: url('./assets/images/form-pattern.png')">
+
+              <h2 class="headline-1 text-center">Contact Us</h2>
+
+              <p class="contact-label">Order Request</p>
+
+              <a href="tel:+88123123456" class="body-1 contact-number hover-underline">+88-123-123456</a>
+
+              <div class="separator"></div>
+
+              <p class="contact-label">Location</p>
+
+              <address class="body-4">
+                Cloud Kitchen, Santhekatte, <br>
+                Udupi 576105.
+              </address>
+
+              <p class="contact-label">Morning Prep Time</p>
+
+              <p class="body-4">
+                Monday to Sunday <br>
+                11.00 am - 2.30pm
+              </p>
+
+              <p class="contact-label">Evening Prep Time</p>
+
+              <p class="body-4">
+                Monday to Sunday <br>
+                05.00 pm - 10.00pm
+              </p>
+
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+
+      <!-- #FEATURES -->
+      <section class="section features text-center" aria-label="features">
+        <div class="container">
+
+          <p class="section-subtitle label-2">Why Choose Us</p>
+
+          <h2 class="headline-1 section-title">Our Strength</h2>
+
+          <ul class="grid-list">
+
+            <li class="feature-item">
+              <div class="feature-card">
+                <div class="card-icon">
+                  <img src="./assets/images/features-icon-1.png" width="100" height="80" loading="lazy" alt="icon">
+                </div>
+                <h3 class="title-2 card-title">Hygienic Food</h3>
+                <p class="label-1 card-text">Lorem Ipsum is simply dummy printing and typesetting.</p>
+              </div>
+            </li>
+
+            <li class="feature-item">
+              <div class="feature-card">
+                <div class="card-icon">
+                  <img src="./assets/images/features-icon-2.png" width="100" height="80" loading="lazy" alt="icon">
+                </div>
+                <h3 class="title-2 card-title">Fresh Environment</h3>
+                <p class="label-1 card-text">Lorem Ipsum is simply dummy printing and typesetting.</p>
+              </div>
+            </li>
+
+            <li class="feature-item">
+              <div class="feature-card">
+                <div class="card-icon">
+                  <img src="./assets/images/features-icon-3.png" width="100" height="80" loading="lazy" alt="icon">
+                </div>
+                <h3 class="title-2 card-title">Skilled Chefs</h3>
+                <p class="label-1 card-text">Lorem Ipsum is simply dummy printing and typesetting.</p>
+              </div>
+            </li>
+
+          </ul>
+
+          <img src="./assets/images/shape-7.png" width="208" height="178" loading="lazy" alt="shape"
+            class="shape shape-1">
+          <img src="./assets/images/shape-8.png" width="120" height="115" loading="lazy" alt="shape"
+            class="shape shape-2">
+
+        </div>
+      </section>
+
+
+      <!-- #EVENT -->
+      <section class="section event bg-black-10" aria-label="event">
+        <div class="container">
+
+          <p class="section-subtitle label-2 text-center">Recent Updates</p>
+
+          <h2 class="section-title headline-1 text-center">Upcoming Event</h2>
+
+          <ul class="grid-list">
+
+            <li>
+              <div class="event-card has-before hover:shine">
+                <div class="card-banner img-holder" style="--width: 350; --height: 450;">
+                  <img src="./assets/images/event-1.jpg" width="350" height="450" loading="lazy"
+                    alt="Flavour so good you'll try to eat with your eyes." class="img-cover">
+                  <time class="publish-date label-2" datetime="2026-02-16">16/02/2026</time>
+                </div>
+                <div class="card-content">
+                  <p class="card-subtitle label-2 text-center">Food, Flavour</p>
+                  <h3 class="card-title title-2 text-center">Flavour so good you'll try to eat with your eyes.</h3>
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="event-card has-before hover:shine">
+                <div class="card-banner img-holder" style="--width: 350; --height: 450;">
+                  <img src="./assets/images/event-2.jpg" width="350" height="450" loading="lazy"
+                    alt="Flavour so good you'll try to eat with your eyes." class="img-cover">
+                  <time class="publish-date label-2" datetime="2026-02-16">16/02/2026</time>
+                </div>
+                <div class="card-content">
+                  <p class="card-subtitle label-2 text-center">Healthy Food</p>
+                  <h3 class="card-title title-2 text-center">Flavour so good you'll try to eat with your eyes.</h3>
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="event-card has-before hover:shine">
+                <div class="card-banner img-holder" style="--width: 350; --height: 450;">
+                  <img src="./assets/images/event-3.jpg" width="350" height="450" loading="lazy"
+                    alt="Flavour so good you'll try to eat with your eyes." class="img-cover">
+                  <time class="publish-date label-2" datetime="2026-02-17">17/02/2026</time>
+                </div>
+                <div class="card-content">
+                  <p class="card-subtitle label-2 text-center">Recipie</p>
+                  <h3 class="card-title title-2 text-center">Flavour so good you'll try to eat with your eyes.</h3>
+                </div>
+              </div>
+            </li>
+
+          </ul>
+
+          <a href="#" class="btn btn-primary">
+            <span class="text text-1">View Our Blog</span>
+            <span class="text text-2" aria-hidden="true">View Our Blog</span>
+          </a>
+
+        </div>
+      </section>
+
+    </article>
+  </main>
+
+
+  <!-- #FOOTER -->
+  <footer class="footer section has-bg-image text-center"
+    style="background-image: url('./assets/images/footer-bg.jpg')">
+    <div class="container">
+
+      <div class="footer-top grid-list">
+
+        <div class="footer-brand has-before has-after">
+
+          <a href="#" class="logo">
+            <img src="./assets/images/logo.svg" width="160" height="50" loading="lazy" alt="Cloud Kitchen - Home">
+          </a>
+
+          <address class="body-4">
+            Cloud Kitchen, Santhekatte, Udupi 576105.
+          </address>
+
+          <a href="mailto:orders@cloudkitchen.com" class="body-4 contact-link">orders@cloudkitchen.com</a>
+
+          <a href="tel:+88123123456" class="body-4 contact-link">Order Request : +88-123-123456</a>
+
+          <p class="body-4">
+            Operating : 09:00 am - 01:00 pm
+          </p>
+
+          <div class="wrapper">
+            <div class="separator"></div>
+            <div class="separator"></div>
+            <div class="separator"></div>
+          </div>
+
+          <p class="title-1">Get News & Offers</p>
+
+          <p class="label-1">
+            Subscribe us & Get <span class="span">25% Off.</span>
+          </p>
+
+          <form action="" class="input-wrapper">
+            <div class="icon-wrapper">
+              <ion-icon name="mail-outline" aria-hidden="true"></ion-icon>
+              <input type="email" name="email_address" placeholder="Your email" autocomplete="off" class="input-field">
+            </div>
+            <button type="submit" class="btn btn-secondary">
+              <span class="text text-1">Subscribe</span>
+              <span class="text text-2" aria-hidden="true">Subscribe</span>
+            </button>
+          </form>
+
+        </div>
+
+        <ul class="footer-list">
+          <li><a href="#" class="label-2 footer-link hover-underline">Home</a></li>
+          <li><a href="#" class="label-2 footer-link hover-underline">Menus</a></li>
+          <li><a href="#" class="label-2 footer-link hover-underline">About Us</a></li>
+          <li><a href="#" class="label-2 footer-link hover-underline">Our Chefs</a></li>
+          <li><a href="#" class="label-2 footer-link hover-underline">Contact</a></li>
+        </ul>
+
+        <ul class="footer-list">
+          <li><a href="#" class="label-2 footer-link hover-underline">Facebook</a></li>
+          <li><a href="#" class="label-2 footer-link hover-underline">Instagram</a></li>
+          <li><a href="#" class="label-2 footer-link hover-underline">Twitter</a></li>
+          <li><a href="#" class="label-2 footer-link hover-underline">Youtube</a></li>
+          <li><a href="#" class="label-2 footer-link hover-underline">Google Map</a></li>
+        </ul>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">
+          &copy; 2026 Cloud Kitchen. All Rights Reserved
+        </p>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <!-- #BACK TO TOP -->
+  <a href="#top" class="back-top-btn active" aria-label="back to top" data-back-top-btn>
+    <ion-icon name="chevron-up" aria-hidden="true"></ion-icon>
+  </a>
+
+
+  <!-- ============================================================
+       LOGIN MODAL START
+       Injected from: Login_Page/auth-modal.html
+       Merged into main site DOM. Hidden by default (no .active class).
+       ============================================================ -->
+
+  <!-- CUSTOMER AUTH MODAL -->
+  <div class="auth-modal" id="auth-modal" role="dialog" aria-modal="true" aria-label="Customer Authentication">
+
+    <!-- Modal Header -->
+    <div class="auth-modal-header">
+      <button class="auth-close-btn" aria-label="Close" title="Close">✕</button>
+      <h2 class="auth-modal-brand"><span>Cloud</span> Kitchen</h2>
+      <p class="auth-modal-tagline">Your cravings, delivered fast</p>
+    </div>
+
+    <!-- Separator -->
+    <div class="auth-separator-line">
+      <div class="auth-separator-diamond" aria-hidden="true"></div>
+    </div>
+
+    <!-- Tabs -->
+    <div class="auth-tabs" id="auth-tabs" role="tablist">
+      <button class="auth-tab-btn active" data-auth-tab="signin" role="tab" aria-selected="true"
+        aria-controls="panel-signin">
+        <span class="tab-icon" aria-hidden="true"></span> SIGN IN
+      </button>
+      <button class="auth-tab-btn" data-auth-tab="signup" role="tab" aria-selected="false" aria-controls="panel-signup">
+        <span class="tab-icon" aria-hidden="true"></span> SIGN UP
+      </button>
+    </div>
+
+    <!-- Main Panels Wrapper -->
+    <div id="auth-main-panels">
+
+      <!-- SIGN IN PANEL -->
+      <div class="auth-panel active" id="panel-signin" data-auth-panel="signin" role="tabpanel"
+        aria-labelledby="tab-signin">
+        <form id="signin-form" novalidate>
+
+          <div class="auth-field-group">
+            <label class="auth-label" for="signin-email">Email or Phone</label>
+            <div class="auth-field-wrap">
+              <input class="auth-input" type="text" id="signin-email" name="emailOrPhone"
+                placeholder="you@example.com or 9876543210" autocomplete="username" required>
+              <span class="auth-field-icon" aria-hidden="true"></span>
+            </div>
+            <p class="auth-error-msg" role="alert" id="signin-email-err"></p>
+          </div>
+
+          <div class="auth-field-group">
+            <label class="auth-label" for="signin-password">Password</label>
+            <div class="auth-field-wrap">
+              <input class="auth-input" type="password" id="signin-password" name="password"
+                placeholder="Enter your password" autocomplete="current-password" required>
+              <button type="button" class="auth-field-icon clickable toggle-password" data-target="signin-password"
+                aria-label="Show password"></button>
+            </div>
+            <p class="auth-error-msg" role="alert" id="signin-pass-err"></p>
+          </div>
+
+          <a href="#" class="auth-forgot-link" id="forgot-link" aria-label="Forgot password?">Forgot Password?</a>
+
+          <button type="submit" class="auth-submit-btn" aria-label="Sign in and start eating">
+            SIGN IN &amp; START EATING
+          </button>
+
+          <div class="auth-divider"><span class="auth-divider-text">OR CONTINUE WITH</span></div>
+
+          <div class="social-buttons four-cols">
+            <button type="button" class="social-btn google" data-provider="Google" aria-label="Sign in with Google">
+              <span class="social-icon" aria-hidden="true"></span><span>Google</span>
+            </button>
+            <button type="button" class="social-btn apple" data-provider="Apple" aria-label="Sign in with Apple">
+              <span class="social-icon" aria-hidden="true"></span><span>Apple</span>
+            </button>
+            <button type="button" class="social-btn facebook" data-provider="Facebook"
+              aria-label="Sign in with Facebook">
+              <span class="social-icon" aria-hidden="true"></span><span>FB</span>
+            </button>
+            <button type="button" class="social-btn phone" data-provider="Phone OTP" aria-label="Sign in with OTP">
+              <span class="social-icon" aria-hidden="true"></span><span>OTP</span>
+            </button>
+          </div>
+
+          <div class="auth-promo-banner" role="note">
+            New here? Sign up and get <strong>50% OFF</strong> your first order!
+          </div>
+
+        </form>
+      </div><!-- /signin panel -->
+
+
+      <!-- SIGN UP PANEL -->
+      <div class="auth-panel" id="panel-signup" data-auth-panel="signup" role="tabpanel" aria-labelledby="tab-signup">
+        <form id="signup-form" novalidate>
+
+          <div class="auth-field-group">
+            <div class="auth-field-row">
+              <div>
+                <label class="auth-label" for="signup-fname">First Name</label>
+                <div class="auth-field-wrap">
+                  <input class="auth-input" type="text" id="signup-fname" name="firstName" placeholder="John"
+                    autocomplete="given-name" required>
+                  <span class="auth-field-icon" aria-hidden="true"></span>
+                </div>
+                <p class="auth-error-msg" role="alert"></p>
+              </div>
+              <div>
+                <label class="auth-label" for="signup-lname">Last Name</label>
+                <div class="auth-field-wrap">
+                  <input class="auth-input" type="text" id="signup-lname" name="lastName" placeholder="Doe"
+                    autocomplete="family-name" required>
+                  <span class="auth-field-icon" aria-hidden="true"></span>
+                </div>
+                <p class="auth-error-msg" role="alert"></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="auth-field-group">
+            <label class="auth-label" for="signup-phone">Mobile Number</label>
+            <div class="phone-field-wrap">
+              <div class="phone-code" aria-label="India country code">+91</div>
+              <div class="auth-field-wrap" style="flex:1">
+                <input class="auth-input" type="tel" id="signup-phone" name="phone" placeholder="98765 43210"
+                  autocomplete="tel-national" maxlength="10" required>
+                <span class="auth-field-icon" aria-hidden="true"></span>
+              </div>
+            </div>
+            <p class="auth-error-msg" role="alert"></p>
+          </div>
+
+          <div class="auth-field-group">
+            <label class="auth-label">Verify OTP</label>
+            <div class="otp-row" id="otp-container">
+              <div class="otp-inputs" role="group" aria-label="OTP input">
+                <input type="text" inputmode="numeric" pattern="\d" maxlength="1" class="otp-box"
+                  aria-label="OTP digit 1">
+                <input type="text" inputmode="numeric" pattern="\d" maxlength="1" class="otp-box"
+                  aria-label="OTP digit 2">
+                <input type="text" inputmode="numeric" pattern="\d" maxlength="1" class="otp-box"
+                  aria-label="OTP digit 3">
+                <input type="text" inputmode="numeric" pattern="\d" maxlength="1" class="otp-box"
+                  aria-label="OTP digit 4">
+                <input type="text" inputmode="numeric" pattern="\d" maxlength="1" class="otp-box"
+                  aria-label="OTP digit 5">
+                <input type="text" inputmode="numeric" pattern="\d" maxlength="1" class="otp-box"
+                  aria-label="OTP digit 6">
+              </div>
+              <button type="button" class="send-otp-btn" id="send-otp-btn" aria-label="Send OTP to mobile number">Send
+                OTP</button>
+            </div>
+            <p class="otp-timer" id="otp-timer" aria-live="polite"></p>
+          </div>
+
+          <div class="auth-field-group">
+            <label class="auth-label" for="signup-email">
+              Email <span
+                style="font-weight:400;text-transform:none;letter-spacing:0;font-size:1.1rem;color:hsla(0,0%,45%,1)">(Optional)</span>
+            </label>
+            <div class="auth-field-wrap">
+              <input class="auth-input" type="email" id="signup-email" name="email" placeholder="john.doe@email.com"
+                autocomplete="email">
+              <span class="auth-field-icon" aria-hidden="true"></span>
+            </div>
+            <p class="auth-error-msg" role="alert"></p>
+          </div>
+
+          <div class="auth-field-group">
+            <label class="auth-label" for="signup-password">Password</label>
+            <div class="auth-field-wrap">
+              <input class="auth-input" type="password" id="signup-password" name="password"
+                placeholder="Create a strong password" autocomplete="new-password" required>
+              <button type="button" class="auth-field-icon clickable toggle-password" data-target="signup-password"
+                aria-label="Show password"></button>
+            </div>
+            <p class="auth-error-msg" role="alert"></p>
+            <div class="password-strength" aria-live="polite" aria-atomic="true">
+              <div class="strength-bar">
+                <div class="strength-fill" aria-hidden="true"></div>
+              </div>
+              <span class="strength-label"></span>
+            </div>
+          </div>
+
+          <div class="auth-checkbox-wrap">
+            <input type="checkbox" class="auth-checkbox" id="agree-terms" name="terms" required>
+            <label class="auth-terms-text" for="agree-terms">
+              I agree to the <a href="#">Terms &amp; Conditions</a> and <a href="#">Privacy Policy</a>
+            </label>
+          </div>
+
+          <button type="submit" class="auth-submit-btn" aria-label="Create account and get 50% off">
+            CREATE ACCOUNT — GET 50% OFF
+          </button>
+
+          <div class="auth-divider"><span class="auth-divider-text">OR SIGN UP WITH</span></div>
+
+          <div class="social-buttons">
+            <button type="button" class="social-btn google" data-provider="Google" aria-label="Continue with Google">
+              <span class="social-icon" aria-hidden="true"></span>Google
+            </button>
+            <button type="button" class="social-btn facebook" data-provider="Facebook"
+              aria-label="Continue with Facebook">
+              <span class="social-icon" aria-hidden="true"></span>Facebook
+            </button>
+          </div>
+
+          <p class="auth-switch-prompt">
+            Already have an account?
+            <button type="button" class="auth-switch-btn" data-auth-tab="signin">Sign In</button>
+          </p>
+
+        </form>
+      </div><!-- /signup panel -->
+
+    </div><!-- /#auth-main-panels -->
+
+
+    <!-- FORGOT PASSWORD PANEL -->
+    <div class="forgot-panel" id="forgot-panel" role="region" aria-label="Forgot Password">
+
+      <button class="auth-back-btn" type="button">← Back to Sign In</button>
+
+      <h3 style="font-family:var(--auth-font-display);font-size:2.2rem;color:var(--white,#fff);margin-bottom:8px;">
+        Reset Password
+      </h3>
+      <p class="auth-subtitle">Forgot your password? No worries — we'll send you a reset link right away.</p>
+
+      <form id="forgot-form" novalidate>
+        <div class="auth-field-group">
+          <label class="auth-label" for="forgot-email">Email or Phone Number</label>
+          <div class="auth-field-wrap">
+            <input class="auth-input" type="text" id="forgot-email" name="emailOrPhone"
+              placeholder="john.doe@email.com or 9876543210" autocomplete="username" required>
+            <span class="auth-field-icon" aria-hidden="true"></span>
+          </div>
+          <p class="auth-error-msg" role="alert"></p>
+        </div>
+        <button type="submit" class="auth-submit-btn">SEND RESET LINK</button>
+      </form>
+
+    </div><!-- /forgot panel -->
+
+
+    <!-- RESET SENT PANEL -->
+    <div class="reset-sent-panel" id="reset-sent-panel" role="region" aria-label="Reset email sent">
+
+      <button class="auth-back-btn" type="button">← Back to Sign In</button>
+
+      <div class="reset-sent-icon" aria-hidden="true"></div>
+
+      <h3
+        style="font-family:var(--auth-font-display);font-size:2.2rem;color:var(--white,#fff);margin-bottom:8px;text-align:center;">
+        Check Your Email!
+      </h3>
+
+      <p class="auth-subtitle" style="text-align:center;">We've sent a password reset link to:</p>
+
+      <p class="reset-masked-email" style="text-align:center;">j***@email.com</p>
+
+      <p class="resend-timer" style="text-align:center;" id="reset-resend-timer"></p>
+
+      <button class="auth-back-btn" type="button" style="margin:16px auto 0;display:block;">Back to Sign In</button>
+
+    </div><!-- /reset-sent panel -->
+
+  </div><!-- /#auth-modal -->
+
+
+  <!-- DEALER AUTH MODAL - Injected from: Login_Page/dealer-modal.html -->
+  <div class="auth-modal dealer-modal-accent" id="dealer-modal" role="dialog" aria-modal="true"
+    aria-label="Dealer / Restaurant Login">
+
+    <!-- Header -->
+    <div class="auth-modal-header">
+      <button class="auth-close-btn" aria-label="Close dealer login" title="Close">✕</button>
+      <h2 class="auth-modal-brand">Dealer <span></span> Login</h2>
+      <p class="auth-modal-tagline">Grow your business with Cloud Kitchen</p>
+    </div>
+
+    <!-- Separator -->
+    <div class="auth-separator-line">
+      <div class="auth-separator-diamond" aria-hidden="true"></div>
+    </div>
+
+    <!-- Tabs -->
+    <div class="auth-tabs" role="tablist">
+      <button class="auth-tab-btn active" data-dealer-tab="dealer-signin" role="tab" aria-selected="true">
+        Sign In
+      </button>
+      <button class="auth-tab-btn" data-dealer-tab="dealer-register" role="tab" aria-selected="false">
+        Register
+      </button>
+    </div>
+
+    <!-- DEALER SIGN IN -->
+    <div class="auth-panel active" data-dealer-panel="dealer-signin" role="tabpanel">
+      <form id="dealer-signin-form" novalidate>
+
+        <div class="auth-field-group">
+          <label class="auth-label" for="dealer-email">Business Email</label>
+          <div class="auth-field-wrap">
+            <input class="auth-input" type="email" id="dealer-email" name="email" placeholder="restaurant@email.com"
+              autocomplete="username" required>
+            <span class="auth-field-icon" aria-hidden="true"></span>
+          </div>
+          <p class="auth-error-msg" role="alert"></p>
+        </div>
+
+        <div class="auth-field-group">
+          <label class="auth-label" for="dealer-password">Password</label>
+          <div class="auth-field-wrap">
+            <input class="auth-input" type="password" id="dealer-password" name="password"
+              placeholder="Enter your password" autocomplete="current-password" required>
+            <button type="button" class="auth-field-icon clickable toggle-password" data-target="dealer-password"
+              aria-label="Show password" style="font-style:normal">&#9679;</button>
+          </div>
+          <p class="auth-error-msg" role="alert"></p>
+        </div>
+
+        <a href="#" class="auth-forgot-link" style="margin-bottom:22px;display:block;">Forgot Password?</a>
+
+        <button type="submit" class="auth-submit-btn" aria-label="Sign in to dealer dashboard">
+          SIGN IN TO DASHBOARD
+        </button>
+
+        <div class="auth-divider"><span class="auth-divider-text">OR</span></div>
+
+        <div class="social-buttons">
+          <button type="button" class="social-btn google" data-provider="Google" aria-label="Sign in with Google">
+            <span class="social-icon" aria-hidden="true">G</span> Google
+          </button>
+          <button type="button" class="social-btn apple" data-provider="Apple" aria-label="Sign in with Apple">
+            <span class="social-icon" aria-hidden="true">&#63743;</span> Apple
+          </button>
+        </div>
+
+        <p class="auth-switch-prompt">
+          New partner?
+          <button type="button" class="auth-switch-btn" data-dealer-tab="dealer-register">Register here →</button>
+        </p>
+
+      </form>
+    </div><!-- /dealer signin -->
+
+
+    <!-- DEALER REGISTER -->
+    <div class="auth-panel" data-dealer-panel="dealer-register" role="tabpanel">
+      <form id="dealer-register-form" novalidate>
+
+        <div class="auth-field-group">
+          <label class="auth-label" for="dealer-restaurant-name">Restaurant / Business Name</label>
+          <div class="auth-field-wrap">
+            <input class="auth-input" type="text" id="dealer-restaurant-name" name="restaurantName"
+              placeholder="Your Restaurant Name" required>
+            <span class="auth-field-icon" aria-hidden="true"></span>
+          </div>
+          <p class="auth-error-msg" role="alert"></p>
+        </div>
+
+        <div class="auth-field-group">
+          <div class="auth-field-row">
+            <div>
+              <label class="auth-label" for="dealer-owner-fname">Owner First Name</label>
+              <div class="auth-field-wrap">
+                <input class="auth-input" type="text" id="dealer-owner-fname" name="ownerFirstName"
+                  placeholder="First Name" required>
+                <span class="auth-field-icon" aria-hidden="true"></span>
+              </div>
+              <p class="auth-error-msg" role="alert"></p>
+            </div>
+            <div>
+              <label class="auth-label" for="dealer-owner-lname">Last Name</label>
+              <div class="auth-field-wrap">
+                <input class="auth-input" type="text" id="dealer-owner-lname" name="ownerLastName"
+                  placeholder="Last Name" required>
+                <span class="auth-field-icon" aria-hidden="true"></span>
+              </div>
+              <p class="auth-error-msg" role="alert"></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="auth-field-group">
+          <label class="auth-label" for="dealer-reg-email">Business Email</label>
+          <div class="auth-field-wrap">
+            <input class="auth-input" type="email" id="dealer-reg-email" name="email" placeholder="restaurant@email.com"
+              required>
+            <span class="auth-field-icon" aria-hidden="true"></span>
+          </div>
+          <p class="auth-error-msg" role="alert"></p>
+        </div>
+
+        <div class="auth-field-group">
+          <label class="auth-label" for="dealer-reg-phone">Business Phone</label>
+          <div class="phone-field-wrap">
+            <div class="phone-code" aria-label="India country code">+91</div>
+            <div class="auth-field-wrap" style="flex:1">
+              <input class="auth-input" type="tel" id="dealer-reg-phone" name="phone" placeholder="98765 43210"
+                maxlength="10" required>
+              <span class="auth-field-icon" aria-hidden="true"></span>
+            </div>
+          </div>
+          <p class="auth-error-msg" role="alert"></p>
+        </div>
+
+        <div class="auth-field-group">
+          <label class="auth-label" for="dealer-reg-password">Create Password</label>
+          <div class="auth-field-wrap">
+            <input class="auth-input" type="password" id="dealer-reg-password" name="password"
+              placeholder="Create a strong password" autocomplete="new-password" required>
+            <button type="button" class="auth-field-icon clickable toggle-password" data-target="dealer-reg-password"
+              aria-label="Show password" style="font-style:normal">&#9679;</button>
+          </div>
+          <p class="auth-error-msg" role="alert"></p>
+          <div class="password-strength" aria-live="polite">
+            <div class="strength-bar">
+              <div class="strength-fill" aria-hidden="true"></div>
+            </div>
+            <span class="strength-label"></span>
+          </div>
+        </div>
+
+        <div class="auth-checkbox-wrap">
+          <input type="checkbox" class="auth-checkbox" id="dealer-terms" name="terms" required>
+          <label class="auth-terms-text" for="dealer-terms">
+            I agree to Cloud Kitchen's <a href="#">Partner Terms</a> and <a href="#">Revenue Sharing Policy</a>
+          </label>
+        </div>
+
+        <button type="submit" class="auth-submit-btn">REGISTER AS PARTNER</button>
+
+        <p class="auth-switch-prompt">
+          Already registered?
+          <button type="button" class="auth-switch-btn" data-dealer-tab="dealer-signin">Sign In</button>
+        </p>
+
+      </form>
+    </div><!-- /dealer register -->
+
+  </div><!-- /#dealer-modal -->
+
+
+  <!-- ADDRESS COLLECTOR MODAL - Injected from: Login_Page/address-collector.html -->
+  <div class="auth-modal address-modal" id="address-modal" role="dialog" aria-modal="true"
+    aria-label="Delivery Address">
+
+    <div class="auth-modal-header">
+      <button class="auth-close-btn" aria-label="Close address form" title="Close">✕</button>
+      <h2 class="auth-modal-brand">📍 Delivery <span>Address</span> 📍</h2>
+      <p class="auth-modal-tagline">Where should we bring the magic?</p>
+    </div>
+
+    <div class="auth-separator-line">
+      <div class="auth-separator-diamond" aria-hidden="true"></div>
+    </div>
+
+    <div class="auth-panel active" style="padding-top:4px;">
+
+      <div class="auth-field-group">
+        <label class="auth-label" for="address-search">🔍 Search Your Location</label>
+        <div class="auth-field-wrap">
+          <input class="auth-input" type="text" id="address-search" name="addressSearch"
+            placeholder="🔎 Start typing your location..." autocomplete="off"
+            aria-label="Search for your delivery address">
+          <span class="auth-field-icon" aria-hidden="true" style="pointer-events:none;">🔍</span>
+        </div>
+        <p style="font-size:1.1rem;color:hsla(0,0%,40%,1);margin-top:4px;letter-spacing:0.5px;">
+          💡 Try typing "demo" to autofill sample address
+        </p>
+      </div>
+
+      <div class="map-placeholder" role="region" aria-label="Map — drag pin to your location">
+        <div id="map-container" style="width:100%;height:100%;"></div>
+        <div class="map-fallback" id="map-fallback">
+          <div class="map-pin-pulse" aria-hidden="true"></div>
+          <div class="map-fallback-icon" aria-hidden="true">🗺️</div>
+          <p class="map-fallback-text">
+            Add your Google Maps API key<br>to enable the live map
+          </p>
+        </div>
+      </div>
+
+      <form id="address-form" novalidate>
+
+        <div class="auth-field-group">
+          <div class="auth-field-row">
+            <div>
+              <label class="auth-label" for="addr-house">🏠 House / Flat No.</label>
+              <div class="auth-field-wrap">
+                <input class="auth-input" type="text" id="addr-house" name="houseNo" placeholder="Flat / House No."
+                  required>
+                <span class="auth-field-icon" aria-hidden="true"></span>
+              </div>
+              <p class="auth-error-msg" role="alert"></p>
+            </div>
+            <div>
+              <label class="auth-label" for="addr-building">🏢 Building / Apt</label>
+              <div class="auth-field-wrap">
+                <input class="auth-input" type="text" id="addr-building" name="building"
+                  placeholder="Building / Apartment" required>
+                <span class="auth-field-icon" aria-hidden="true"></span>
+              </div>
+              <p class="auth-error-msg" role="alert"></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="auth-field-group">
+          <div class="auth-field-row">
+            <div>
+              <label class="auth-label" for="addr-area">📍 Area / Locality</label>
+              <div class="auth-field-wrap">
+                <input class="auth-input" type="text" id="addr-area" name="area" placeholder="Neighbourhood / Area"
+                  required>
+                <span class="auth-field-icon" aria-hidden="true"></span>
+              </div>
+              <p class="auth-error-msg" role="alert"></p>
+            </div>
+            <div>
+              <label class="auth-label" for="addr-landmark">
+                📍 Nearby Landmark
+                <span
+                  style="font-weight:400;text-transform:none;letter-spacing:0;font-size:1.1rem;color:hsla(0,0%,45%,1)">(Optional)</span>
+              </label>
+              <div class="auth-field-wrap">
+                <input class="auth-input" type="text" id="addr-landmark" name="landmark"
+                  placeholder="Near school, park, etc.">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="auth-field-group">
+          <div class="auth-field-row">
+            <div>
+              <label class="auth-label" for="addr-city">🌆 City</label>
+              <div class="auth-field-wrap">
+                <input class="auth-input" type="text" id="addr-city" name="city" placeholder="Your city" required>
+                <span class="auth-field-icon" aria-hidden="true"></span>
+              </div>
+              <p class="auth-error-msg" role="alert"></p>
+            </div>
+            <div>
+              <label class="auth-label" for="addr-state">📌 State</label>
+              <div class="auth-field-wrap">
+                <input class="auth-input" type="text" id="addr-state" name="state" placeholder="State" required>
+                <span class="auth-field-icon" aria-hidden="true"></span>
+              </div>
+              <p class="auth-error-msg" role="alert"></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="auth-field-group">
+          <label class="auth-label" for="addr-pincode">📮 Pincode</label>
+          <div class="auth-field-wrap">
+            <input class="auth-input" type="text" id="addr-pincode" name="pincode" placeholder="6-digit pincode"
+              maxlength="6" inputmode="numeric" required>
+            <span class="auth-field-icon" aria-hidden="true"></span>
+          </div>
+          <p class="auth-error-msg" role="alert"></p>
+        </div>
+
+        <div class="auth-field-group">
+          <label class="auth-label">💾 Save As</label>
+          <div class="address-type-selector" role="group" aria-label="Save address as">
+            <button type="button" class="address-type-btn selected" data-type="home" aria-pressed="true">🏠
+              Home</button>
+            <button type="button" class="address-type-btn" data-type="work" aria-pressed="false">💼 Work</button>
+            <button type="button" class="address-type-btn" data-type="other" aria-pressed="false">📍 Other</button>
+          </div>
+        </div>
+
+        <button type="submit" class="auth-submit-btn" aria-label="Save address and start ordering">
+          ✅ SAVE ADDRESS &amp; START ORDERING
+        </button>
+
+      </form>
+
+    </div><!-- /address panel -->
+
+  </div><!-- /#address-modal -->
+
+
+  <!-- USER DASHBOARD OVERLAY - Injected from: Login_Page/user-dashboard-preview.html -->
+  <div class="user-dashboard-overlay" id="user-dashboard-overlay" role="dialog" aria-modal="true"
+    aria-label="Your account dashboard">
+    <div class="dashboard-card">
+
+      <div class="dashboard-avatar" aria-hidden="true" id="dashboard-avatar">🍽️</div>
+
+      <h2 class="dashboard-welcome">
+        Hey, <span class="dashboard-user-name" id="dashboard-user-name">Foodie</span>! 👋
+      </h2>
+
+      <p class="dashboard-points">
+        You have <strong class="dashboard-points-val" id="dashboard-points-val">0</strong> reward points
+      </p>
+
+      <div class="dashboard-stats" role="list">
+        <div class="stat-box" role="listitem">
+          <div class="stat-num" aria-label="0 orders placed">0</div>
+          <div class="stat-name">Orders</div>
+        </div>
+        <div class="stat-box" role="listitem">
+          <div class="stat-num" aria-label="0 saved items">0</div>
+          <div class="stat-name">Saved</div>
+        </div>
+        <div class="stat-box" role="listitem">
+          <div class="stat-num" aria-label="Gold membership tier">🏆</div>
+          <div class="stat-name">Tier</div>
+        </div>
+      </div>
+
+      <div class="auth-promo-banner" id="dashboard-promo" style="margin-bottom:20px;" role="note">
+        🎉 Welcome gift: <strong>50% OFF</strong> your first order!
+      </div>
+
+      <!--
+        HOOK: Replace the button below with your order routing logic.
+        On click, close this overlay and navigate to the menu / cart.
+        Example:
+          document.getElementById('dashboard-start-btn').addEventListener('click', () => {
+            document.getElementById('user-dashboard-overlay').classList.remove('active');
+            document.body.style.overflow = '';
+            // TODO: redirect to order flow or scroll to menu
+            document.getElementById('menu').scrollIntoView({ behavior: 'smooth' });
+          });
+      -->
+      <button class="dashboard-close-btn" id="dashboard-start-btn" type="button" aria-label="Start ordering food">
+        🍕 START ORDERING NOW
+      </button>
+
+    </div>
+  </div>
+  <!-- LOGIN MODAL END -->
+
+
+  <!--
+    DEALER DASHBOARD HOOK:
+    After dealer login success, dealerAuth.modal.close() is called.
+    Insert your dealer dashboard redirect here. Example:
+      window.location.href = '/dealer-dashboard.html';
+    Or show a dealer-specific overlay with the same pattern as user-dashboard-overlay above.
+  -->
+
+
+  <!-- custom js link (main site + auth system merged) -->
+  <script src="./assets/js/script.js"></script>
+
+  <!-- ionicon link -->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+  <!--
+    GOOGLE MAPS (optional):
+    Uncomment and replace YOUR_KEY to enable live map in address collector.
+    The initGoogleMaps callback is already wired in auth.js.
+    <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_KEY&libraries=places&callback=initGoogleMaps" async defer></script>
+  -->
+
+</body>
+
+</html>
